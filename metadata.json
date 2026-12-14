@@ -1,0 +1,6 @@
+{
+  "name": "Beylereli Tesbih",
+  "description": "Tesbih Tanıma ve Bakım Asistanı",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
